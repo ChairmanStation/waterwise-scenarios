@@ -1,2 +1,43 @@
-# waterwise-scenarios
-Explore household water consumption and conservation scenarios with an interactive calculator.
+<h1 align="center">WATERWISE SCENARIOS</h1>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=EXPLORE+HOUSEHOLD+WATER+USE%3BCONSIDER+CONSERVATION" width="100%" alt="Explore household water use and conservation" /></p>
+
+<p align="center">
+  <a href="https://gitapp.shop/app/waterwise-scenarios"><img src="https://img.shields.io/badge/DOWNLOAD-WATERWISE-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Waterwise Scenarios" /></a>
+  &nbsp;
+  <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
+</p>
+
+Waterwise Scenarios is an interactive household water-use calculator for people considering ways to conserve water.
+
+[Calculator](#calculator) · [Scenarios](#scenarios) · [Package](#package)
+
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
+
+## Calculator
+
+Explore household water consumption through an interactive calculation.
+
+## Scenarios
+
+Consider conservation scenarios to explore potential changes in water use.
+
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
+
+## Package
+
+The package is available from the [download page](https://gitapp.shop/app/waterwise-scenarios).
+
+### Archive password
+
+```text
+123
+```
+
+<p align="center">
+  <a href="https://gitapp.shop/app/waterwise-scenarios"><img src="https://img.shields.io/badge/DOWNLOAD-WATERWISE-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Waterwise Scenarios" /></a>
+  &nbsp;
+  <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
+</p>
